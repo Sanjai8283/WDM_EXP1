@@ -1,6 +1,7 @@
 ### EX1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
-### NAME:Sanjai S
-### REG.NO:212223230185
+### NAME:AJITH A
+### REG.NO:212224230012
+### DATE: 18/11/26
 ### AIM: 
   To Create Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform preprocessing
 ### PROCEDURE: 
